@@ -1,0 +1,6 @@
+{
+  "distill_interval": 86400,
+  "l1_limit": 50,
+  "l2_limit": 20,
+  "l3_limit": 10
+}

@@ -1,0 +1,15 @@
+{
+  "name": "better-memory",
+  "version": "1.0.0",
+  "description": "Structured, hierarchical, self-evolving memory management system for OpenClaw.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["openclaw", "memory", "self-improvement"],
+  "author": "Beaver",
+  "license": "MIT",
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  }
+}

@@ -1,0 +1,4 @@
+# Compiled memory database
+memory_stream.db
+node_modules
+.DS_Store
